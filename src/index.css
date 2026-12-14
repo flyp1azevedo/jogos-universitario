@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+h1, h2, h3, .font-titulo { color: var(--cor-titulo, inherit); }
+.text-white h1, .text-white h2, .text-white .font-titulo, .bg-marca .font-titulo { color: inherit; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Acessibilidade ---------- */
+.pular { position: absolute; left: 12px; top: -64px; z-index: 100; background: #000; color: #fff; padding: 10px 16px; border-radius: 8px; font-weight: 700; }
+.pular:focus { top: 10px; }
+:focus-visible { outline: 3px solid rgb(var(--cor-destaque, 30 107 255)); outline-offset: 2px; }
+main:focus, h1:focus, h2:focus { outline: none; }
+html[data-mov=off] *, html[data-mov=off] *::before, html[data-mov=off] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+html[data-links=on] a { text-decoration: underline !important; text-underline-offset: 3px; }
+html[data-leg=on] { --fonte-texto: "Atkinson Hyperlegible"; --fonte-titulo: "Atkinson Hyperlegible"; }
+html[data-leg=on] body { letter-spacing: .02em; word-spacing: .08em; line-height: 1.7; }
+html[data-hc=on] body, html[data-hc=on] header, html[data-hc=on] aside, html[data-hc=on] main, html[data-hc=on] footer,
+html[data-hc=on] .bg-white, html[data-hc=on] .bg-slate-50, html[data-hc=on] .bg-slate-100, html[data-hc=on] .bg-marca { background: #000 !important; color: #fff !important; }
+html[data-hc=on] * { border-color: #fff !important; }
+html[data-hc=on] h1, html[data-hc=on] h2, html[data-hc=on] h3, html[data-hc=on] .font-titulo, html[data-hc=on] a { color: #ffe600 !important; }
+html[data-hc=on] .text-slate-500, html[data-hc=on] .text-slate-600, html[data-hc=on] .text-slate-700 { color: #fff !important; }
+html[data-hc=on] button, html[data-hc=on] input, html[data-hc=on] select, html[data-hc=on] textarea { background: #000 !important; color: #fff !important; }
+html[data-hc=on] :focus-visible { outline: 4px solid #ffe600 !important; outline-offset: 3px; }
